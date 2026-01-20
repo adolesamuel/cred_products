@@ -57,7 +57,7 @@ final productList = [
     name: 'iPhone XS Max 4GB......',
     price: 295999,
     previousPrice: 315000,
-    seller: Assets.images.ogabassey.svg(),
+    seller: Assets.images.ogabasseySvg.svg(),
   ),
 
   Product(

@@ -41,14 +41,23 @@ class FeaturedMerchants extends StatelessWidget {
               ],
             ),
             37.verticalSpace,
-            Wrap(
-              spacing: 40.w,
-              runSpacing: 30.h,
-              children: merchantList.map((merchant) {
-                return MerchantGridItem(merchant: merchant);
-              }).toList(),
+            SizedBox(
+              height: 500.h,
+              child: GridView.count(
+                crossAxisCount: 4,
+                shrinkWrap: true,
+                mainAxisSpacing: 24.h,
+                crossAxisSpacing: 24.w,
+                childAspectRatio: 0.65,
+                primary: false,
+                physics: NeverScrollableScrollPhysics(),
+                padding: Constants.horizontalPadding,
+                children: merchantList.map((merchant) {
+                  return MerchantGridItem(merchant: merchant);
+                }).toList(),
+              ),
             ),
-            100.verticalSpace,
+            20.verticalSpace,
           ],
         ),
       ),
@@ -65,14 +74,15 @@ class MerchantGridItem extends StatelessWidget {
     return InkWell(
       onTap: () {},
       child: SizedBox(
-        width: 100.w,
+        width: 130.w,
+        height: 100.h,
         child: Column(
           children: [
-            merchant.image,
+            SizedBox(height: 60, width: 60, child: merchant.image),
             4.verticalSpace,
             Text(
               merchant.name,
-              maxLines: 1,
+              textAlign: TextAlign.center,
               style: TextStyle(
                 fontWeight: FontWeight.w500,
                 fontSize: 12.sp,

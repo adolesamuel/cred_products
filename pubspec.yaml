@@ -91,11 +91,11 @@ flutter:
   fonts:
     - family: Avenir
       fonts:
-        - asset: fonts/avenir/Avenir-Regular.ttf
-        - asset: fonts/avenir/Avenir-Black.ttf
-        - asset: fonts/avenir/Avenir-Book.ttf
-        - asset: fonts/avenir/Avenir-Heavy.ttf
-        - asset: fonts/avenir/Avenir-Light.ttf
+        - asset: fonts/avenir/Avenir_Regular.ttf
+        - asset: fonts/avenir/Avenir_Black.ttf
+        - asset: fonts/avenir/Avenir_Book.ttf
+        - asset: fonts/avenir/Avenir_Heavy.ttf
+        - asset: fonts/avenir/Avenir_Light.ttf
   #   - family: Trajan Pro
   #     fonts:
   #       - asset: fonts/TrajanPro.ttf
