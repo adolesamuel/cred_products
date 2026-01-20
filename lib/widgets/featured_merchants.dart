@@ -51,7 +51,6 @@ class FeaturedMerchants extends StatelessWidget {
                 childAspectRatio: 0.65,
                 primary: false,
                 physics: NeverScrollableScrollPhysics(),
-                padding: Constants.horizontalPadding,
                 children: merchantList.map((merchant) {
                   return MerchantGridItem(merchant: merchant);
                 }).toList(),
