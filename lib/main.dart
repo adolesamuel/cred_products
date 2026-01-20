@@ -1,4 +1,5 @@
 import 'package:credpal/widgets/dashboard_appbar.dart';
+import 'package:credpal/widgets/search_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -37,7 +38,6 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final horizontalPadding = EdgeInsets.symmetric(horizontal: 16.w);
     return Scaffold(
       appBar: const DashboardAppBar(),
       body: SafeArea(
@@ -45,50 +45,8 @@ class HomePage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // Header Section
-
               // Search Bar
-              Padding(
-                padding: EdgeInsets.all(16.w),
-                child: Row(
-                  children: [
-                    Expanded(
-                      child: Container(
-                        padding: EdgeInsets.symmetric(
-                          horizontal: 16.w,
-                          vertical: 12.h,
-                        ),
-                        decoration: BoxDecoration(
-                          color: Colors.white,
-                          borderRadius: BorderRadius.circular(12.r),
-                        ),
-                        child: Row(
-                          children: [
-                            Icon(Icons.search, color: Colors.grey, size: 24.sp),
-                            SizedBox(width: 12.w),
-                            Text(
-                              'Search for products or stores',
-                              style: TextStyle(
-                                fontSize: 14.sp,
-                                color: Colors.grey,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-                    SizedBox(width: 12.w),
-                    Container(
-                      padding: EdgeInsets.all(12.w),
-                      decoration: BoxDecoration(
-                        color: Colors.white,
-                        borderRadius: BorderRadius.circular(12.r),
-                      ),
-                      child: Icon(Icons.qr_code_scanner, size: 24.sp),
-                    ),
-                  ],
-                ),
-              ),
+              SearchWidget(),
 
               // Products Grid
               Padding(

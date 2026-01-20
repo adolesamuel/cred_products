@@ -1,4 +1,5 @@
 import 'package:credpal/app_colors.dart';
+import 'package:credpal/generated/assets.gen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -38,17 +39,9 @@ class DashboardAppBar extends StatelessWidget implements PreferredSizeWidget {
                         ),
                       ),
                       4.horizontalSpace,
-                      CircleAvatar(
-                        radius: 16.r,
-                        backgroundColor: Colors.white,
-                        child: Padding(
-                          padding: const EdgeInsets.all(8.0),
-                          child: Icon(
-                            Icons.highlight,
-                            size: 12,
-                            color: Color(0xFF274FED),
-                          ),
-                        ),
+                      InkWell(
+                        onTap: () {},
+                        child: Assets.icons.exclamation.svg(),
                       ),
                     ],
                   ),
