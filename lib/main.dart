@@ -1,4 +1,5 @@
 import 'package:credpal/widgets/dashboard_appbar.dart';
+import 'package:credpal/widgets/products_widget.dart';
 import 'package:credpal/widgets/search_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -49,47 +50,7 @@ class HomePage extends StatelessWidget {
               SearchWidget(),
 
               // Products Grid
-              Padding(
-                padding: EdgeInsets.symmetric(horizontal: 16.w),
-                child: GridView.count(
-                  crossAxisCount: 2,
-                  shrinkWrap: true,
-                  physics: const NeverScrollableScrollPhysics(),
-                  mainAxisSpacing: 16.h,
-                  crossAxisSpacing: 16.w,
-                  childAspectRatio: 0.75,
-                  children: [
-                    _buildProductCard(
-                      productName: 'Nokia G20',
-                      price: '₦ 39,780',
-                      oldPrice: '₦ 88,000',
-                      badge: 'Pay\n40%',
-                      imageUrl: '',
-                    ),
-                    _buildProductCard(
-                      productName: 'iPhone XS Max 4GB..',
-                      price: '₦ 295,999',
-                      oldPrice: '₦ 315,000',
-                      vendor: 'ogabassey',
-                      imageUrl: '',
-                    ),
-                    _buildProductCard(
-                      productName: 'Anker Soundcore..',
-                      price: '₦ 39,780',
-                      oldPrice: '₦ 88,000',
-                      vendor: 'okayfones',
-                      imageUrl: '',
-                    ),
-                    _buildProductCard(
-                      productName: 'iPhone 12 Pro',
-                      price: '₦ 490,500',
-                      oldPrice: '₦ 515,000',
-                      vendor: 'iMat Stores',
-                      imageUrl: '',
-                    ),
-                  ],
-                ),
-              ),
+              ProductsWidget(),
 
               SizedBox(height: 24.h),
 
