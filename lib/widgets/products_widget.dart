@@ -41,104 +41,102 @@ class ProductGridItem extends StatelessWidget {
       symbol: '₦',
       decimalDigits: 0,
     );
-    return Container(
-      height: 174.h,
-      width: 161.w,
-      decoration: BoxDecoration(
-        color: Colors.white,
+    return Material(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(16.r),
+      shadowColor: Colors.grey.withO(0.1),
+      child: InkWell(
         borderRadius: BorderRadius.circular(16.r),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.grey.withO(0.1),
-            spreadRadius: 0,
-            blurRadius: 10,
-            offset: const Offset(0, 4), // changes position of shadow
-          ),
-        ],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Product Image
-          Expanded(
-            child: Stack(
-              children: [
-                Center(child: SizedBox(child: product.image)),
-
-                Positioned(
-                  top: 8.h,
-                  left: 8.w,
-                  child: Container(
-                    clipBehavior: Clip.hardEdge,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      boxShadow: [
-                        BoxShadow(
-                          color: Colors.grey.withO(0.25),
-                          spreadRadius: 0,
-                          blurRadius: 10,
-                          offset: const Offset(0, 4),
-                        ),
-                      ],
-                    ),
-                    child: CircleAvatar(
-                      backgroundColor: Colors.white,
-                      radius: 28.r,
-                      child: Padding(
-                        padding: const EdgeInsets.all(4.0),
-                        child: product.seller,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-
-          // Product Details
-          Padding(
-            padding: EdgeInsets.all(10.w),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  product.name,
-                  style: TextStyle(
-                    fontSize: 14.sp,
-                    fontWeight: FontWeight.w800,
-                  ),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                ),
-                8.verticalSpace,
-                Row(
+        onTap: () {},
+        child: Container(
+          height: 174.h,
+          width: 161.w,
+          decoration: BoxDecoration(borderRadius: BorderRadius.circular(16.r)),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              // Product Image
+              Expanded(
+                child: Stack(
                   children: [
-                    Text(
-                      currencyFormatter.format(product.price),
-                      style: TextStyle(
-                        fontSize: 14.sp,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.primary,
-                      ),
-                    ),
-                    8.horizontalSpace,
-                    Text(
-                      currencyFormatter.format(product.previousPrice),
-                      style: TextStyle(
-                        fontSize: 12.sp,
-                        color: AppColors.blueB3B,
-                        fontWeight: FontWeight.w500,
-                        decoration: TextDecoration.lineThrough,
-                        decorationColor: AppColors.blueB3B,
-                        decorationThickness: 1,
+                    Center(child: SizedBox(child: product.image)),
+
+                    Positioned(
+                      top: 8.h,
+                      left: 8.w,
+                      child: Container(
+                        clipBehavior: Clip.hardEdge,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          boxShadow: [
+                            BoxShadow(
+                              color: Colors.grey.withO(0.25),
+                              spreadRadius: 0,
+                              blurRadius: 10,
+                              offset: const Offset(0, 4),
+                            ),
+                          ],
+                        ),
+                        child: CircleAvatar(
+                          backgroundColor: Colors.white,
+                          radius: 28.r,
+                          child: Padding(
+                            padding: const EdgeInsets.all(4.0),
+                            child: product.seller,
+                          ),
+                        ),
                       ),
                     ),
                   ],
                 ),
-              ],
-            ),
+              ),
+
+              // Product Details
+              Padding(
+                padding: EdgeInsets.all(10.w),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      product.name,
+                      style: TextStyle(
+                        fontSize: 14.sp,
+                        fontWeight: FontWeight.w800,
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    8.verticalSpace,
+                    Row(
+                      children: [
+                        Text(
+                          currencyFormatter.format(product.price),
+                          style: TextStyle(
+                            fontSize: 14.sp,
+                            fontWeight: FontWeight.w800,
+                            color: AppColors.primary,
+                          ),
+                        ),
+                        8.horizontalSpace,
+                        Text(
+                          currencyFormatter.format(product.previousPrice),
+                          style: TextStyle(
+                            fontSize: 12.sp,
+                            color: AppColors.blueB3B,
+                            fontWeight: FontWeight.w500,
+                            decoration: TextDecoration.lineThrough,
+                            decorationColor: AppColors.blueB3B,
+                            decorationThickness: 1,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
-        ],
+        ),
       ),
     );
   }
