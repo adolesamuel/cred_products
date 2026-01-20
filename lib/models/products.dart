@@ -54,7 +54,7 @@ final productList = [
   ),
   Product(
     image: Assets.images.iphoneXr.image(),
-    name: 'Iphone XS Max 4GB......',
+    name: 'iPhone XS Max 4GB......',
     price: 295999,
     previousPrice: 315000,
     seller: Assets.images.ogabassey.svg(),
@@ -62,7 +62,7 @@ final productList = [
 
   Product(
     image: Assets.images.iphone12.image(),
-    name: 'Iphone 12 Pro',
+    name: 'iPhone 12 Pro',
     price: 490500,
     previousPrice: 515000,
     seller: Assets.images.imageStores.svg(),

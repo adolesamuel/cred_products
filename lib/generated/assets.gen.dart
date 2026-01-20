@@ -14,6 +14,13 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart' as _svg;
 import 'package:vector_graphics/vector_graphics.dart' as _vg;
 
+class $FontsGen {
+  const $FontsGen();
+
+  /// Directory path: fonts/avenir
+  $FontsAvenirGen get avenir => const $FontsAvenirGen();
+}
+
 class $AssetsIconsGen {
   const $AssetsIconsGen();
 
@@ -116,11 +123,40 @@ class $AssetsImagesGen {
   ];
 }
 
+class $FontsAvenirGen {
+  const $FontsAvenirGen();
+
+  /// File path: fonts/avenir/Avenir_Black.ttf
+  String get avenirBlack => 'fonts/avenir/Avenir_Black.ttf';
+
+  /// File path: fonts/avenir/Avenir_Book.ttf
+  String get avenirBook => 'fonts/avenir/Avenir_Book.ttf';
+
+  /// File path: fonts/avenir/Avenir_Heavy.ttf
+  String get avenirHeavy => 'fonts/avenir/Avenir_Heavy.ttf';
+
+  /// File path: fonts/avenir/Avenir_Light.ttf
+  String get avenirLight => 'fonts/avenir/Avenir_Light.ttf';
+
+  /// File path: fonts/avenir/Avenir_Regular.ttf
+  String get avenirRegular => 'fonts/avenir/Avenir_Regular.ttf';
+
+  /// List of all assets
+  List<String> get values => [
+    avenirBlack,
+    avenirBook,
+    avenirHeavy,
+    avenirLight,
+    avenirRegular,
+  ];
+}
+
 class Assets {
   const Assets._();
 
   static const $AssetsIconsGen icons = $AssetsIconsGen();
   static const $AssetsImagesGen images = $AssetsImagesGen();
+  static const $FontsGen fonts = $FontsGen();
 }
 
 class AssetGenImage {

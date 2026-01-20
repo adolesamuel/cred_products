@@ -1,3 +1,4 @@
+import 'package:credpal/generated/fonts.gen.dart';
 import 'package:credpal/widgets/dashboard_appbar.dart';
 import 'package:credpal/widgets/featured_merchants.dart';
 import 'package:credpal/widgets/products_widget.dart';
@@ -26,6 +27,7 @@ class MyApp extends StatelessWidget {
             colorScheme: ColorScheme.fromSeed(
               seedColor: const Color(0xFF274FED),
             ),
+            fontFamily: FontFamily.avenir,
             scaffoldBackgroundColor: const Color(0xFFF5F5FF),
           ),
           home: const HomePage(),
@@ -53,7 +55,7 @@ class HomePage extends StatelessWidget {
               children: [
                 // Products Grid
                 ProductsWidget(),
-
+                // Featured Merchants
                 FeaturedMerchants(),
               ],
             ),
