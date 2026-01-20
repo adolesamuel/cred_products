@@ -38,6 +38,16 @@ class $AssetsImagesGen {
   AssetGenImage get ankerSoundcore =>
       const AssetGenImage('assets/images/anker_soundcore.png');
 
+  /// File path: assets/images/cassper.svg
+  SvgGenImage get cassper => const SvgGenImage('assets/images/cassper.svg');
+
+  /// File path: assets/images/dreamworks.svg
+  SvgGenImage get dreamworks =>
+      const SvgGenImage('assets/images/dreamworks.svg');
+
+  /// File path: assets/images/hubmart.svg
+  SvgGenImage get hubmart => const SvgGenImage('assets/images/hubmart.svg');
+
   /// File path: assets/images/image_stores.svg
   SvgGenImage get imageStores =>
       const SvgGenImage('assets/images/image_stores.svg');
@@ -50,6 +60,16 @@ class $AssetsImagesGen {
   AssetGenImage get iphoneXr =>
       const AssetGenImage('assets/images/iphone_xr.png');
 
+  /// File path: assets/images/just_fones.svg
+  SvgGenImage get justFones =>
+      const SvgGenImage('assets/images/just_fones.svg');
+
+  /// File path: assets/images/just_used.svg
+  SvgGenImage get justUsed => const SvgGenImage('assets/images/just_used.svg');
+
+  /// File path: assets/images/justrite.svg
+  SvgGenImage get justrite => const SvgGenImage('assets/images/justrite.svg');
+
   /// File path: assets/images/nokia_g20.png
   AssetGenImage get nokiaG20 =>
       const AssetGenImage('assets/images/nokia_g20.png');
@@ -57,19 +77,42 @@ class $AssetsImagesGen {
   /// File path: assets/images/ogabassey.svg
   SvgGenImage get ogabassey => const SvgGenImage('assets/images/ogabassey.svg');
 
+  /// File path: assets/images/ogabassey_merchant.svg
+  SvgGenImage get ogabasseyMerchant =>
+      const SvgGenImage('assets/images/ogabassey_merchant.svg');
+
   /// File path: assets/images/okay_fones.svg
   SvgGenImage get okayFones =>
       const SvgGenImage('assets/images/okay_fones.svg');
 
+  /// File path: assets/images/orile.svg
+  SvgGenImage get orile => const SvgGenImage('assets/images/orile.svg');
+
+  /// File path: assets/images/pointek.svg
+  SvgGenImage get pointek => const SvgGenImage('assets/images/pointek.svg');
+
+  /// File path: assets/images/slot.svg
+  SvgGenImage get slot => const SvgGenImage('assets/images/slot.svg');
+
   /// List of all assets
   List<dynamic> get values => [
     ankerSoundcore,
+    cassper,
+    dreamworks,
+    hubmart,
     imageStores,
     iphone12,
     iphoneXr,
+    justFones,
+    justUsed,
+    justrite,
     nokiaG20,
     ogabassey,
+    ogabasseyMerchant,
     okayFones,
+    orile,
+    pointek,
+    slot,
   ];
 }
 
