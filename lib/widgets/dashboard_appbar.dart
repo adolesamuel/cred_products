@@ -90,5 +90,5 @@ class DashboardAppBar extends StatelessWidget implements PreferredSizeWidget {
   }
 
   @override
-  Size get preferredSize => const Size.fromHeight(kToolbarHeight + 70);
+  Size get preferredSize => const Size.fromHeight(kToolbarHeight + 90);
 }

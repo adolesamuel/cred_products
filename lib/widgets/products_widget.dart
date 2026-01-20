@@ -82,7 +82,7 @@ class ProductGridItem extends StatelessWidget {
                           radius: 28.r,
                           child: Padding(
                             padding: const EdgeInsets.all(4.0),
-                            child: product.seller,
+                            child: FittedBox(child: product.seller),
                           ),
                         ),
                       ),
